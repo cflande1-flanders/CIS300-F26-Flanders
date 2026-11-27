@@ -18,11 +18,26 @@ h4 {color: var(--accent); font-size: 1em; margin-top: 0;}
 .form-confirmation {display: none;}
 .update-title {color: var(--accent); font-size: 1em; font-weight: bold; margin-top: 0;}
 .theory-image {display: block; max-width: 100%; height: auto; margin: 1em auto;}
-.unmaasking-page {background-color: var(--background); /* background-image: url("mask.png") */; background-repeat: no-repeat; background-position: center 350px; background-size: 900px auto; background-attachment: fixed;}
+.main-hall-page {background-color: var(--background); background-image: url("mountains.png"); background-repeat: no-repeat; background-position: center 350px; background-size: 900px auto; background-attachment: fixed;}
+.wyrdnet-page {background-color: var(--background); background-image: url("stag.png"); background-repeat: no-repeat; background-position: center 350px; background-size: 900px auto; background-attachment: fixed;}
+.prythian-page {background-color: var(--background); background-image: url("cauldron.png"); background-repeat: no-repeat; background-position: center 350px; background-size: 900px auto; background-attachment: fixed;}
+.unmaasking-page {background-color: var(--background); background-image: url("mask.png"); background-repeat: no-repeat; background-position: center 350px; background-size: 900px auto; background-attachment: fixed;}
+.suriel-page {background-color: var(--background); background-image: url("star.png"); background-repeat: no-repeat; background-position: center 350px; background-size: 900px auto; background-attachment: fixed;}
 .theory-video {display: block; width: 100%; max-width: 700px; aspect-ratio: 16 / 9; margin: 1em auto;}
-nav {text-align: left; padding: 0;}
+nav {grid-column: auto; position: sticky; top: 20px; align-self: start;}
 nav a {display:block; color: var(--primary); text-decoration: none; margin-bottom: 2em;}
 nav a:visited, nav a:hover, nav a:active {color: var(--primary);}
+nav a.instagram-link {display: inline-block; margin-bottom: 0;}
+.instagram-icon {display: block; position: relative; width: 40px; height: 40px; background: radial-gradient(circle at 30% 110%,
+        #ffdb8b 0%,
+        #ee653d 25%,
+        #d42e81 50%,
+        #a237b6 75%,
+        #3e57bc 100%);
+    border-radius: 10px;}
+.instagram-icon::after {content: ""; position: absolute; top: 6px; left: 6px; width: 24px; height: 24px; border: 2px solid white; border-radius: 7px;}
+.instagram-icon::before {content: ""; position: absolute; top: 13px; left: 13px; width: 10px; height: 10px; border: 2px solid white; border-radius: 50%;}
+.instagram-icon span {position: absolute; top: 9px; right: 9px; width: 4px; height: 4px; background-color: white; border-radius: 50%;}
 main {padding: 0;}
 aside {border: 1px solid var(--primary); padding: 15px;}
 #forgotten-melody-countdown {border: 1px solid var(--secondary); padding: 15px; margin-bottom: 15px; text-align: center;}
@@ -55,6 +70,25 @@ td {color: var(--text);}
 footer {text-align: center; padding: 1em; margin-top: 15px; color: var(--amber);}
 footer a {color: var(--amber);}
 .desktop-nav {display: none;}
+.instagram-link-mobile {
+    display: none;
+}
+@media (max-width: 599px) {
+.main-hall-page,
+.wyrdnet-page,
+.prythian-page,
+.unmaasking-page,
+.suriel-page 
+{background-attachment: scroll; background-size: 100% auto; background-position: center 400px;}
+.instagram-link-mobile {
+    display: block;
+    position: fixed;
+    right: 0;
+    top: 330px;
+    margin: 0;
+    z-index: 1000;
+}
+}
 @media (min-width: 600px) {
 .full-title {display: inline;}
 .short-title {display: none;}
@@ -65,7 +99,6 @@ footer a {color: var(--amber);}
 nav {grid-column: 1 / -1;}}
 @media (min-width: 1024px) {
 .columns {grid-template-columns: 140px 1fr 220px;}
-@media (max-width: 599px) {.unmaasking-page {background-attachment: scroll; background-size: 100% auto; background-position: center 300px;}}
 nav {grid-column: auto;}
 .desktop-nav {text-align: left;}
 .desktop-nav a {display: block; margin: 0 0 2em 0;}}
