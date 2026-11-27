@@ -101,4 +101,5 @@ nav {grid-column: 1 / -1;}}
 .columns {grid-template-columns: 140px 1fr 220px;}
 nav {grid-column: auto;}
 .desktop-nav {text-align: left;}
-.desktop-nav a {display: block; margin: 0 0 2em 0;}}
+.desktop-nav a {display: block; margin: 0 0 2em 0;}
+.suriel-page .columns {grid-template-columns: 140px 1fr;}}
